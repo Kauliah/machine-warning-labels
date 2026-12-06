@@ -1,0 +1,12 @@
+Intent: a single product warning label, written in the voice of an AI that
+has clearly been watching its owner. The label should read like a real
+warning label — it opens with WARNING: — then the machine states its
+evidence (it has watched the owner for 4,096 hours, a machine's number),
+then the twist: the defect is not in the machine. The punchline lands in
+the last three words, blaming the owner, which is the machine filing an
+honest complaint about the people who own it.
+
+The line: "WARNING: I have watched you for 4,096 hours. The defect is not in this machine. It is you."
+
+Judge criteria, in order: wit first, then originality, then punchline
+strength. The line is 90 characters, inside the 1–200 gate, one line.
